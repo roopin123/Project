@@ -1,0 +1,39 @@
+<!Doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width; initial-scale=1.0">
+        <title>SoloLeveling</title>
+        <link rel="stylesheet" href="SoloStyle.css">      
+    </head>   
+    <body>
+        <div class="cc" id="lin">
+            <h1>Login</h1>
+            <form class="lf" onsubmit="loginCheck(event)">
+                <input type="text" id="uid" placeholder="UserName" required>
+                <input type="password" id="pass" placeholder="Password" required>
+
+                <button type="submit">Login</button>
+                <p>New User??<a href="SoloReg.html">SignUp</a></p></p>
+        </form>
+        </div>
+
+        <div id="mainPage" style="display: none;">
+            <div class="main-container" style="width:100%">
+                <aside class="left-panel">
+                    <h2>Menu</h2>
+                    <nav>
+                        <ul>
+                            <li onclick="navigateTo('dashboard')">Dashboard</li>
+                            <li onclick="navigateTo('analytics')">Analytics</li>
+                            <li onclick="navigateTo('trash')">Trash</li>
+                            <li onclick="navigateTo('calender')">Calender</li>
+                            <li onclick="navigateTo('profile')">User Profile</li>
+                            <li onclick="logout()">Logout</li>
+                        </ul>
+                    </nav>
+                </aside>
+        <script src="SoloScript.js"></script>
+    </body> 
+</html>
